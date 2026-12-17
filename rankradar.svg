@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="#bafb66">
+<title>RankRadar</title>
+<path fill-rule="evenodd" d="M4 115 31 22H65C102 22 111 69 74 82L97 115H66L46 85H38L29 115ZM52 40V67Q52 70 55 68L78 55Q81 53.5 78 52L55 39Q52 37 52 40Z"/>
+<path d="M81 12Q104 17 105 42" stroke="#bafb66" stroke-width="8" stroke-linecap="round" fill="none"/>
+<circle cx="109" cy="12" r="6"/>
+</svg>
